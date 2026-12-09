@@ -9,6 +9,8 @@ p=Path('data/stream-history.json')
 data=json.loads(p.read_text()); records=data['records']
 override=json.loads(Path('override.json').read_text())
 value=int(override.get('override',0))
+# An undated or stale active override is ambiguous; never carry it into another day.
+if value and override.get('date') != date: raise SystemExit()
 if value not in (0,1,2,3): raise ValueError('Invalid override')
 old=records.get(date,{})
 if old.get('locked') or old.get('source')=='manual': raise SystemExit()
