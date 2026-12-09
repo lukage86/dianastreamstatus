@@ -1,5 +1,12 @@
 {
   "trackingStarted": "2026-12-01",
   "timezone": "America/Los_Angeles",
-  "records": {}
+  "records": {
+    "2026-12-01": {
+      "status": "canceled",
+      "source": "manual",
+      "locked": true,
+      "notes": ""
+    }
+  }
 }
