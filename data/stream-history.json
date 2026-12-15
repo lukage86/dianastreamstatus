@@ -889,6 +889,12 @@
       "source": "manual",
       "locked": true,
       "notes": ""
+    },
+    "2026-11-24": {
+      "status": "canceled",
+      "source": "manual",
+      "locked": true,
+      "notes": ""
     }
   }
 }
