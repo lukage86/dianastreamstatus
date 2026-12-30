@@ -947,6 +947,12 @@
       "notes": "Schedule-based; reconstructed from override history.",
       "source": "automatic",
       "status": "streamed"
+    },
+    "2026-12-30": {
+      "status": "unknown",
+      "source": "automatic",
+      "locked": false,
+      "notes": ""
     }
   },
   "timezone": "America/Los_Angeles",
